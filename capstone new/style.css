@@ -1,0 +1,30 @@
+body{
+    background:url(./pictures/Untitled\ design.png);
+}
+.nav-container{
+    background-color: #1d5973;
+}
+.intro-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 200px;
+}
+.head{
+    text-align: center;
+    font-family:'Dancing Script';
+    font-size: 6rem;
+    color: #FFC0CB;
+}
+.sub-head{
+    text-align: center;
+    color: #472D14;
+}
+.footer{
+    margin-top: 300px;
+    margin-left: 30px;
+}
+.toggle{
+    margin-top: 30px;
+    margin-left: 15px;
+}

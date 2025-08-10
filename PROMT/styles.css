@@ -1,0 +1,211 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #111;
+  }
+  
+  /* Header Styles */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+  }
+  
+  .header .logo h1 {
+    color: #fff;
+    font-size: 24px;
+  }
+  
+  nav ul {
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+  }
+  
+  .cta-button {
+    background-color: #ff6347;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  
+  /* Hero Section */
+  .hero-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .hero-section .background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  }
+  
+  .hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  
+  .hero-content h2 {
+    font-size: 50px;
+    color: #fff;
+  }
+  
+  .hero-content p {
+    font-size: 20px;
+    color: #fff;
+    margin: 20px 0;
+  }
+  
+  /* Featured Collections Section */
+  .featured-collections {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .featured-collections h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .collections-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+  }
+  
+  .collection-item {
+    width: 200px;
+  }
+  
+  .collection-item img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .collection-item p {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+  
+  /* How It Works Section */
+  .how-it-works {
+    background-color: #222;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .how-it-works h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .steps {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+  }
+  
+  .step {
+    width: 150px;
+  }
+  
+  .step h3 {
+    font-size: 20px;
+    color: #ff6347;
+  }
+  
+  .step p {
+    font-size: 18px;
+  }
+  
+  /* Featured Designs Section */
+  .featured-designs {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .featured-designs h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .designs-gallery {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+  }
+  
+  .design-item img {
+    width: 200px;
+    border-radius: 10px;
+  }
+  
+  /* Social Proof Section */
+  .social-proof {
+    background-color: #333;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .social-proof h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .social-feed {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+  }
+  
+  .social-item img {
+    width: 200px;
+    border-radius: 50%;
+  }
+  
+  /* Footer Section */
+  .footer {
+    background-color: #222;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+  }
+  
+  .footer-social a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
